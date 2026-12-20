@@ -8,5 +8,4 @@ class Solution:
             else:
                 f[str(sorted(i))] = [i]
         
-        result = [i for i in f.values()]
-        return result
+        return list(f.values())
