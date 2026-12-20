@@ -1,11 +1,13 @@
 class Solution:
     def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
-        
-        f = {}
-        for i in strs:
-            if str(sorted(i)) in f:
-                f[str(sorted(i))].append(i)
+
+        mappings = {}
+
+        for word in strs:
+            sorted_word = tuple(sorted(word))
+            if sorted_word in mappings:
+                mappings[sorted_word].append(word)
             else:
-                f[str(sorted(i))] = [i]
+                mappings[sorted_word] = [word]
         
-        return list(f.values())
+        return list(mappings.values())
