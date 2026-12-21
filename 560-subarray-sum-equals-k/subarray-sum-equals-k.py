@@ -1,7 +1,6 @@
 class Solution:
     def subarraySum(self, nums: List[int], k: int) -> int:
-        d = {}
-        d[0]=1
+        d={0:1}
         cnt = 0
         sum = 0
         for i in nums:
