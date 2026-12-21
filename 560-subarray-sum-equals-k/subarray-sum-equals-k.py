@@ -1,12 +1,12 @@
 class Solution:
     def subarraySum(self, nums: List[int], k: int) -> int:
-        d={0:1}
-        cnt = 0
-        sum = 0
-        for i in nums:
-            sum+=i
-            n = sum-k
-            cnt += d.get(n,0)
-            d[sum]=d.get(sum,0)+1
-        return cnt
+        my_map = {0: 1}
+        total_sum = 0 
+        ans = 0 
+
+        for num in nums :
+            total_sum += num 
+            ans += my_map.get(total_sum -k , 0)
+            my_map[total_sum] = my_map.get(total_sum, 0) +1
+        return ans 
 
