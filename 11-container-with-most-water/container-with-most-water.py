@@ -6,7 +6,8 @@ class Solution:
             w = j-i
             l = min(height[i],height[j])
             area = w*l
-            maz = max(maz,area)
+            if area>maz:
+                maz= area
             if height[i]<height[j]:
                 i+=1
             else:
