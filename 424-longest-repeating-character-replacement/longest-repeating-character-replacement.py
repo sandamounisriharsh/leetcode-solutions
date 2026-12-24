@@ -7,7 +7,7 @@ class Solution:
             st[ord(s[j]) - ord("A")] += 1
             maxf = max(maxf, st[ord(s[j]) - ord("A")])
 
-            while (j - i + 1) - maxf > k:
+            if (j - i + 1) - maxf > k:
                 st[ord(s[i]) - ord("A")] -= 1
                 i += 1
 
