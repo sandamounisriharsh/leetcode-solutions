@@ -11,6 +11,5 @@ class Solution:
                 st[ord(s[i]) - ord("A")] -= 1
                 i += 1
 
-            lent = max(lent, j - i + 1)
 
-        return lent
+        return len(s)-i
